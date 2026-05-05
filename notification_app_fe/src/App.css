@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+}
+
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  color: #1e1b4b;
+  margin-bottom: 8px;
+}
+
+.container::before {
+  content: "Create, fetch and manage campus notifications easily";
+  display: block;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+input {
+  width: 90%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #c7d2fe;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #4f46e5;
+}
+
+button {
+  padding: 13px 20px;
+  margin: 10px 6px;
+  border: none;
+  border-radius: 12px;
+  background: #4f46e5;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+.list {
+  margin-top: 25px;
+}
+
+.card {
+  background: white;
+  margin: 15px auto;
+  padding: 18px;
+  border-radius: 16px;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #4f46e5;
+}
+
+.card p:first-child {
+  font-size: 17px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.card p {
+  color: #374151;
+}
+
+.card button {
+  background: #16a34a;
+}
+
+.card button:hover {
+  background: #15803d;
+}
